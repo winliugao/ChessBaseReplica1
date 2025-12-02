@@ -1,0 +1,1 @@
+Place the 'stockfish' binary executable here.

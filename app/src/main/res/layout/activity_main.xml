@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ChessBase Replica"
+        android:textSize="24sp"/>
+
+
+    <!-- Icons / buttons for bases -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:useDefaultMargins="true"
+        android:paddingTop="16dp">
+
+
+        <Button
+            android:id="@+id/btn_opening_whites"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Opening - Whites" />
+
+
+        <Button
+            android:id="@+id/btn_opening_blacks"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Opening - Blacks" />
+
+
+        <Button
+            android:id="@+id/btn_tactics"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Tactics" />
+
+
+        <Button
+            android:id="@+id/btn_problems"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="Problems" />
+
+
+    </GridLayout>
+
+
+</LinearLayout>
